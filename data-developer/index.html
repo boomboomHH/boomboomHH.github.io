@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>李洋昊 — 数据开发简历</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{
+    --ink:#16232f; --body:#33475b; --muted:#68798a;
+    --accent:#1f4e79; --line:#e2e9f0; --bg:#eef2f6;
+  }
+  body{
+    font-family:"Microsoft YaHei","PingFang SC",system-ui,-apple-system,sans-serif;
+    background:var(--bg); color:var(--body); line-height:1.75;
+    -webkit-font-smoothing:antialiased; padding:26px 16px 40px;
+  }
+  .shell{max-width:960px;margin:0 auto;}
+  .switch{
+    display:flex;gap:8px;justify-content:center;margin-bottom:16px;flex-wrap:wrap;
+  }
+  .switch a{
+    font-size:13.5px; text-decoration:none; color:#4a5d6e;
+    background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:7px 18px; transition:.18s;
+  }
+  .switch a:hover{color:var(--accent);border-color:#b7cadb;}
+  .switch a.on{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .paper{
+    background:#fff;border-radius:14px;overflow:hidden;
+    box-shadow:0 8px 28px rgba(22,38,55,.09);
+  }
+  .rail{height:5px;background:linear-gradient(90deg,var(--accent) 0%,#2f6ba3 62%,#c9a227 100%);}
+  .inner{padding:34px 42px 40px;}
+  header{
+    display:flex;align-items:center;justify-content:space-between;gap:26px;
+    padding-bottom:20px;border-bottom:2px solid var(--accent);
+  }
+  h1{
+    font-size:38px;letter-spacing:2px;color:var(--ink);line-height:1.1;
+    display:inline-block;vertical-align:middle;margin-right:20px;font-weight:700;
+  }
+  .tagline{
+    display:inline-block;vertical-align:middle;font-size:15px;font-weight:700;
+    color:var(--accent);border-left:3px solid var(--accent);padding-left:12px;line-height:1.4;
+  }
+  .contact{margin-top:12px;font-size:13.5px;color:var(--muted);}
+  .contact a{color:var(--muted);text-decoration:none;border-bottom:1px dotted #b9c7d3;}
+  .contact a:hover{color:var(--accent);border-color:var(--accent);}
+  .contact .sep{margin:0 9px;color:#c3cfda;}
+  .avatar{
+    width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 18%;
+    border:2px solid #fff;box-shadow:0 0 0 1.5px var(--line),0 6px 16px rgba(22,38,55,.1);
+    flex:0 0 auto;
+  }
+  section{margin-top:26px;}
+  h2{
+    font-size:15px;color:var(--accent);letter-spacing:1.4px;font-weight:700;
+    padding-left:11px;position:relative;margin-bottom:12px;padding-bottom:7px;
+    border-bottom:1px solid var(--line);
+  }
+  h2::before{
+    content:"";position:absolute;left:0;top:3px;bottom:11px;width:3.5px;
+    background:var(--accent);border-radius:2px;
+  }
+  .row{display:flex;align-items:baseline;gap:20px;}
+  .row .d{flex:0 0 132px;font-size:13.5px;color:var(--muted);white-space:nowrap;}
+  .row .o{font-weight:700;font-size:16px;color:var(--ink);}
+  .row .r{margin-left:auto;font-size:14px;font-weight:700;color:var(--accent);white-space:nowrap;}
+  .sub{margin-left:152px;margin-top:2px;font-size:13.5px;color:#54697c;}
+  ul{list-style:none;margin-top:9px;}
+  li{position:relative;padding-left:16px;text-align:justify;font-size:14.5px;}
+  li+li{margin-top:5px;}
+  li::before{
+    content:"";position:absolute;left:1px;top:11px;width:5px;height:5px;
+    border-radius:50%;background:#9db4c9;
+  }
+  li b{color:var(--ink);}
+  .skill{display:flex;gap:20px;align-items:baseline;font-size:14px;}
+  .skill+.skill{margin-top:8px;}
+  .skill .k{flex:0 0 132px;font-weight:700;color:var(--accent);}
+  .skill .v{color:var(--body);}
+  .award{font-size:14px;}
+  .award b{color:var(--ink);}
+  .outline{font-size:14px;text-align:justify;}
+  footer{
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
+    font-size:12.5px;color:#93a3b1;text-align:center;
+  }
+  @media (max-width:640px){
+    body{padding:14px 10px 26px;}
+    .inner{padding:22px 18px 26px;}
+    header{flex-direction:column-reverse;align-items:flex-start;gap:14px;}
+    h1{font-size:29px;margin-right:12px;}
+    .tagline{font-size:13px;padding-left:9px;}
+    .contact{font-size:12.5px;line-height:1.9;}
+    .avatar{width:72px;height:72px;}
+    .row{flex-wrap:wrap;gap:0 10px;}
+    .row .d{flex:0 0 auto;}
+    .row .r{margin-left:0;white-space:normal;}
+    .sub{margin-left:0;}
+    .skill{display:block;}
+    .skill .k{display:block;}
+    li{font-size:13.5px;}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="switch">
+    <a class="on" href="./">数据开发</a>
+    <a href="../data-analyst/">数据分析</a>
+    <a href="../">作品集首页</a>
+  </div>
+
+  <div class="paper">
+    <div class="rail"></div>
+    <div class="inner">
+      <header>
+        <div>
+          <h1>李洋昊</h1>
+          <span class="tagline">求职意向：数据开发</span>
+          <div class="contact">
+            <span><a href="tel:18405021956">184 0502 1956</a></span><span class="sep">|</span>
+            <span><a href="mailto:2441349498@qq.com">2441349498@qq.com</a></span><span class="sep">|</span>
+            <span>厦门</span><span class="sep">|</span>
+            <span><a href="https://boomboomHH.github.io" target="_blank" rel="noopener">boomboomHH.github.io</a></span>
+          </div>
+        </div>
+        <img class="avatar" src="data:image/jpeg;base64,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" alt="李洋昊">
+      </header>
+
+      <section>
+        <h2>教育背景</h2>
+        <div class="row">
+          <span class="d">2023.09 — 2027.06</span>
+          <span class="o">厦门理工大学</span>
+          <span class="r">人工智能 · 本科（2027 届）</span>
+        </div>
+        <div class="sub">主修课程：数据库原理与应用、数据结构与算法、Linux 操作系统、机器学习、神经网络与深度学习、概率论与数理统计。</div>
+      </section>
+
+      <section>
+        <h2>工作经历</h2>
+        <div class="row">
+          <span class="d">2025.07 — 2025.09</span>
+          <span class="o">康惠（惠州）半导体有限公司</span>
+          <span class="r">数据专员（实习）</span>
+        </div>
+        <div class="sub">CASIL 中国航天国际控股集团</div>
+        <ul>
+          <li><b>报表交付：</b>对接各部门报表需求，用 SQL 从 ERP / MES 系统取数，独立完成交付排程、采购订单查询等业务报表，满足部门约 80% 的日常取数需求。</li>
+          <li><b>效率改进：</b>把高频重复的取数逻辑封装为存储过程，同类报表后续直接调用生成，不再重复手写查询。</li>
+          <li><b>口径治理：</b>与业务部门确认字段含义与统计口径，核对取数结果与系统数据是否一致；关键指标用 Power BI 呈现，供管理层查看交付排程与采购进度。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>项目经历</h2>
+        <div class="row">
+          <span class="d">2024.11 — 2025.06</span>
+          <span class="o">制造企业交付与库存数据仓库</span>
+          <span class="r">个人独立项目 · AI 辅助开发</span>
+        </div>
+        <ul>
+          <li><b>项目背景：</b>模拟制造企业 ERP / MES 业务数据（订单、订单明细、每日库存、交付记录），复现多源口径不一致、报表依赖人工汇总的问题，独立完成一套可重复执行的离线数据仓库；四层建模与 ETL 脚本由 AI 生成初稿，业务口径定义、问题排查与验证由我完成。</li>
+          <li><b>建模与增量：</b>按 ODS / DWD / DWS / ADS 四层拆分，落地 4 张事实表与 2 张维度表；报表查询走汇总层而不扫明细，源库不被报表拖慢。批次水位表记录各表已抽取的最大时间戳，按日增量加载并支持全量与增量重跑；客户与物料用 SCD2 拉链，可按业务发生时点还原当时的统计口径。</li>
+          <li><b>质量校验与修正：</b>AI 初稿在去重时直接丢行、不留剔除记录，ODS 与 DWD 行数对不上时分不清是脏数据还是漏数，金额字段也未做勾稽。我把去重改为按主键保留最新批次并输出剔除行数与原因，金额按「数量 × 单价」重算、差异回写标记列。注入重复主键、空值、金额不勾稽、日期越界四类脏数据后，分「含脏数据」与「干净数据」两组各跑一批，对比两层行数差与 10 条质量规则的命中数，检验修正是否生效。</li>
+          <li><b>产出：</b>覆盖 6 个月业务周期（订单约 2 万条、订单明细约 6 万条、库存约 9 万行），支撑交付准时率趋势、延期客户排名、库存周转、缺料清单等 8 类报表口径；跑批日志留存每步耗时、影响行数与状态，失败可从断点续跑。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>专业技能</h2>
+        <div class="skill"><span class="k">数据库与取数</span><span class="v">MySQL、SQL 多表关联 / 存储过程、数据表结构维护、ERP / MES 系统取数</span></div>
+        <div class="skill"><span class="k">分析与报表</span><span class="v">Power BI、Tableau、帆软报表、Excel（透视表 / VLOOKUP）、业务报表制作</span></div>
+        <div class="skill"><span class="k">脚本与工具</span><span class="v">Python、Pandas / NumPy、Matplotlib 可视化、Linux 常用命令、机器学习基础算法、网页爬虫</span></div>
+      </section>
+
+      <section>
+        <h2>获奖经历</h2>
+        <div class="award">2025 &nbsp; 睿抗机器人开发者大赛（RAICOM）编程技能赛 · <b>三等奖</b></div>
+      </section>
+
+      <section>
+        <h2>个人概述</h2>
+        <div class="outline">熟悉制造企业 ERP / MES 业务数据，能独立走完「需求对接 → 系统取数 → 报表开发 → 看板呈现」全链路；以 SQL 为主要工具，会用存储过程收敛重复取数，能用 Python 做清洗与可视化，用 Power BI / 帆软交付业务报表。</div>
+      </section>
+
+      <footer>李洋昊 · 数据开发方向 · 2027 届</footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>
